@@ -1,18 +1,7 @@
 import React from 'react';
 import Button from '../Button';
 
-/*
-Props:
-- submission: object with fields
-- editable: boolean (show action buttons & inputs when editing)
-- isEditing: boolean (current card in edit mode)
-- editData: object (values for editing) used only when isEditing true
-- onChange: (e) => void for inputs
-- onEdit: () => void
-- onSave: () => void
-- onCancel: () => void
-- onDelete: () => void
-*/
+
 
 const FieldRow = ({ label, value, isEditing, name, onChange, smallLabel }) => {
   return (
@@ -76,7 +65,7 @@ const SubmissionCard = ({
               <Button
                 onClick={onSave}
                 bgColor="bg-[#000000]"
-                textColor="text-white"
+                textColor="text-[white]"
                 padding="py-[5px] px-[41px]"
                 rounded="rounded-[5px]"
                 className="text-[15px] leading-[1.219] font-medium w-[138px] h-[27px]"
